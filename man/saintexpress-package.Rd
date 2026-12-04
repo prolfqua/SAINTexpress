@@ -4,7 +4,7 @@
 \name{SAINTexpress-package}
 \alias{SAINTexpress}
 \alias{SAINTexpress-package}
-\title{SAINTexpress: Pure R Implementation of SAINTexpress}
+\title{SAINTexpress: Score Protein-Protein Interactions with SAINTexpress}
 \description{
 Scores bait-prey interactions in affinity purification-mass spectrometry
 (AP-MS) experiments with the SAINTexpress model (Teo et al. 2014). For each

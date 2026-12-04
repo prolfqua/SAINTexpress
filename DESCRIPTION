@@ -1,5 +1,5 @@
 Package: SAINTexpress
-Title: Pure R Implementation of 'SAINTexpress'
+Title: Score Protein-Protein Interactions with 'SAINTexpress'
 Version: 1.0.0
 Authors@R: c(
     person("Witold", "Wolski", , "witold.wolski@fgcz.uzh.ch",
@@ -13,12 +13,11 @@ Authors@R: c(
     person("Damian", "Fermin", ,
         role = c("aut", "cph"),
         comment = "Author and copyright holder of the original SAINTexpress C++ implementation"))
-Description: A pure R implementation of the 'SAINTexpress' scoring engines
-    for affinity purification-mass spectrometry data, covering both the
-    spectral-count and intensity models, together with validation of 'SAINT'
-    input tables. The output mirrors the native 'SAINTexpress' 'list.txt'
-    format, so protein-protein interactions can be scored without external
-    binaries. The underlying method is described in Teo et al. (2014)
+Description: Scores protein-protein interactions in affinity
+    purification-mass spectrometry data with the 'SAINTexpress'
+    spectral-count and intensity models, and validates 'SAINT' input tables.
+    The output mirrors the native 'SAINTexpress' list.txt format, so
+    interactions can be scored without external binaries. The underlying method is described in Teo et al. (2014)
     <doi:10.1016/j.jprot.2013.10.023>.
 License: GPL (>= 3)
 URL: https://prolfqua.github.io/SAINTexpress/, https://github.com/prolfqua/SAINTexpress

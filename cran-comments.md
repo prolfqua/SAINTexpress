@@ -1,6 +1,9 @@
 ## Resubmission
 
-This is a resubmission of SAINTexpress 1.0.0, uploaded earlier today. The GitHub repository was renamed from saintexpress to SAINTexpress to match the package name, so the URL and BugReports fields in DESCRIPTION now point to the new location. The code is unchanged.
+This is a resubmission of SAINTexpress 1.0.0. In response to the review of 4 December:
+
+* Removed the redundant "R Implementation" from the start of the Title and Description.
+* Single quotes now enclose only software names ('SAINTexpress', 'SAINT'); the file format list.txt is no longer quoted.
 
 ## R CMD check results
 
